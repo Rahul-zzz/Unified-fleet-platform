@@ -1,0 +1,6 @@
+{
+  "name": "unified-fleet-platform",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Static portal for the existing FLEETIQ and Vehicle + Carrier Analysis applications"
+}
